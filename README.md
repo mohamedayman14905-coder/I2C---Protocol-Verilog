@@ -150,9 +150,3 @@ design for synthesis.
 - **Faster/slower SCL:** change the `CLK_DIV` parameter on `I2C_Master`.
 - **Additional transactions:** repeat the `start`/`busy` handshake block in
   the testbench's `initial` block with new `tx_data`/`rw` values.
-
-## License
-
-This project was built for educational purposes as part of a Digital
-Logic / FPGA university course. Feel free to fork, adapt, and reuse for
-your own coursework.
